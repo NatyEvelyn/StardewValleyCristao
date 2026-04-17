@@ -2,6 +2,8 @@
 
 # Stardew Valley Cristão 🐔
 
+![Banner do mod Stardew Valley Cristão](assets/stardewvalleymod.png)
+
 Projeto de `Natália Evelyn`, criado para tornar o jogo `Stardew Valley` mais adaptado para cristãos que preferem uma experiência com referências mais próximas de Jesus Cristo e, ao mesmo tempo, **espalhar Sua mensagem de forma respeitosa, acessível e amorosa**.
 
 Esta adaptação não tem como objetivo atacar, desrespeitar ou excluir qualquer público, grupo ou crença. Baseado no mod `Christian Conversion`, o projeto em PT-BR amplia a proposta original com escolhas autorais da Natália, como a mudança de “Hermit” para **`Discípulo`**, nomes de festivais mais próximos dos feriados conhecidos no Brasil e diálogos com referências bíblicas mais explícitas.
