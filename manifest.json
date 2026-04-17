@@ -1,0 +1,16 @@
+{
+  "Name": "Stardew Valley Cristao",
+  "Author": "Natália Evelyn",
+  "Description": "Versão PT-BR do mod Christian Conversion, com mais textos bíblicos e dois PNGs adicionais. Crédito ao autor do mod original em inglês: p0sTpWnEd.",
+  "Version": "1.0.0",
+  "UniqueID": "NataliaEvelyn.StardewValleyCristao",
+  "MinimumApiVersion": "4.0.0",
+  "ContentPackFor": { "UniqueID": "Pathoschild.ContentPatcher" },
+  "Dependencies": [
+    { "UniqueID": "Pathoschild.ContentPatcher", "MinimumVersion": "2.9.0" }
+  ],
+  "UpdateKeys": [
+    "GitHub:NatyEvelyn/StardewValleyCristao",
+    "Nexus:45090"
+  ]
+}
